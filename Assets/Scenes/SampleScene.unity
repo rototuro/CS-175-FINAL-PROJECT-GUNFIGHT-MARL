@@ -556,6 +556,16 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 0
+  movementSpeed: 6
+  shootCooldown: 0.5
+  maximumHitpoints: 3
+  rb: {fileID: 0}
+  aimPivot: {fileID: 0}
+  muzzle: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  opponent: {fileID: 0}
+  spawnPoint: {fileID: 0}
+  gameCamera: {fileID: 0}
 --- !u!114 &402826218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1491,7 +1501,7 @@ GameObject:
   - component: {fileID: 1589757148}
   m_Layer: 7
   m_Name: Player_Rico
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1909,7 +1919,7 @@ GameObject:
   - component: {fileID: 2143457349}
   m_Layer: 7
   m_Name: Player_Chet
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
