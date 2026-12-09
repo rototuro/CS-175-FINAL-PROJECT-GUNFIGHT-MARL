@@ -1,16 +1,18 @@
 using Unity.MLAgents;
 using Unity.MLAgents.Actuators;
+using Unity.MLAgents.Sensors;
 using UnityEngine;
 
 public class GunfightAgent : Agent
 {
-    [Header("Player Attributes")] 
-    [SerializeField] private float movementSpeed = 6f;
+    [Header("Player Attributes")] [SerializeField]
+    private float movementSpeed = 6f;
+
     [SerializeField] private float shootCooldown = 0.5f;
     [SerializeField] private int maximumHitpoints = 3;
-    
-    [Header ("References")]
-    [SerializeField] private Rigidbody rb;
+
+    [Header("References")]
+    [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform aimPivot;
     [SerializeField] private Transform muzzle;
     [SerializeField] private GameObject projectilePrefab;
@@ -21,12 +23,31 @@ public class GunfightAgent : Agent
     private int _hitpoints;
     private float _gunCooldown;
 
+    private void Start()
+    {
+        if (rb == null) rb = GetComponent<Rigidbody2D>();
+        if (gameCamera == null) gameCamera = Camera.main;
+    }
+
     public override void OnEpisodeBegin()
     {
+        if (rb == null) rb = GetComponent<Rigidbody2D>();
+        if (gameCamera == null) gameCamera = Camera.main;
+        
         _hitpoints = maximumHitpoints;
         _gunCooldown = 0f;
         transform.position = spawnPoint.position;
         rb.linearVelocity = Vector3.zero;
+    }
+
+    public override void CollectObservations(VectorSensor sensor)
+    {
+        sensor.AddObservation(transform.localPosition.x);
+        sensor.AddObservation(transform.localPosition.y);
+        sensor.AddObservation(rb.linearVelocity.x / movementSpeed);
+        sensor.AddObservation(rb.linearVelocity.y / movementSpeed);
+        sensor.AddObservation(aimPivot != null ? aimPivot.localEulerAngles.z / 180f - 1f : 0f);
+        sensor.AddObservation( (float) _hitpoints / maximumHitpoints);
     }
 
     public override void OnActionReceived(ActionBuffers actions)
@@ -41,7 +62,7 @@ public class GunfightAgent : Agent
     {
         ActionSegment<float> continuous = actionsOut.ContinuousActions;
         ActionSegment<int> discrete = actionsOut.DiscreteActions;
-        
+
         /* MOVEMENT */
         float movementX = Input.GetAxisRaw("Horizontal");
         float movementY = Input.GetAxisRaw("Vertical");
@@ -50,26 +71,80 @@ public class GunfightAgent : Agent
         {
             movement.Normalize();
         }
+
         continuous[0] = movement.x;
         continuous[1] = movement.y;
-        
+
         /* AIMING */
         float aimAngle = 0f;
-        if (gameCamera && aimPivot)
+        if (gameCamera != null && aimPivot != null)
         {
             Vector3 cursorPosition = gameCamera.ScreenToWorldPoint(Input.mousePosition);
             Vector2 cursorVector = cursorPosition - aimPivot.position;
             float angle = Mathf.Atan2(cursorVector.y, cursorVector.x) * Mathf.Rad2Deg;
             aimAngle = Mathf.Clamp(angle / 180f, -1f, 1f);
         }
+
         continuous[2] = aimAngle;
-        
+
         /* FIRING */
         discrete[0] = Input.GetMouseButton(0) ? 1 : 0;
     }
 
-    public void ApplyActions(ActionBuffers actions)
+    private void ApplyActions(ActionBuffers actions)
     {
-        ;
+        float moveX = Mathf.Clamp(actions.ContinuousActions[0], -1f, 1f);
+        float moveY = Mathf.Clamp(actions.ContinuousActions[1], -1f, 1f);
+        float aimNormalized = Mathf.Clamp(actions.ContinuousActions[2], -1f, 1f);
+        bool gunWasFired = actions.DiscreteActions[0] == 1;
+
+        /* MOVE CHARACTER */
+        Vector2 movementVector = new Vector2(moveX, moveY);
+        if (movementVector.sqrMagnitude > 1f)
+        {
+            movementVector.Normalize();
+        }
+
+        rb.linearVelocity = movementVector * movementSpeed;
+
+        /* TURN MUZZLE */
+        if (aimPivot != null)
+        {
+            float aimAngle = aimNormalized * 180f;
+            aimPivot.rotation = Quaternion.Euler(0f, 0f, aimAngle);
+        }
+
+        /* FIRE PROJECTILE */
+        if (gunWasFired && _gunCooldown <= 0f && projectilePrefab != null && muzzle != null)
+        {
+            _gunCooldown = shootCooldown;
+            GameObject bullet = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity);
+            Vector2 fireDirection = aimPivot != null ? aimPivot.right : Vector2.right;
+
+            RicochetProjectile projectile = bullet.GetComponent<RicochetProjectile>();
+            if (projectile != null)
+            {
+                projectile.Fire(fireDirection, this);
+            }
+        }
+    }
+
+    public void RegisterHit(GunfightAgent assailant)
+    {
+        _hitpoints--;
+        if (assailant != null && assailant != this)
+        {
+            assailant.AddReward(1f);
+        }
+        AddReward(-1f);
+
+        if (_hitpoints <= 0f)
+        {
+            EndEpisode();
+            if (opponent != null)
+            {
+                opponent.EndEpisode();
+            }
+        }
     }
 }

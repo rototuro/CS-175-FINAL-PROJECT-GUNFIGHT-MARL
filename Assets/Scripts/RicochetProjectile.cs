@@ -8,15 +8,11 @@ public class RicochetProjectile : MonoBehaviour
     private int _ricochets;
 
     private Rigidbody2D _rb;
+    private GunfightAgent _attacker;
     private Vector2 _currentVelocity;
     void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
-    }
-
-    void Start()
-    {
-        Fire(Vector2.right);
     }
     
     /* Update cycle synchronized with physics engine.
@@ -38,13 +34,12 @@ public class RicochetProjectile : MonoBehaviour
             return;
         }
 
-        if (collision.gameObject.CompareTag("Player"))
+        if (collision.gameObject.TryGetComponent<GunfightAgent>(out var recipient))
         {
-            Destroy(gameObject);
-            collision.gameObject.TryGetComponent<Player>(out var player);
+            recipient.RegisterHit(_attacker);
             
             /* Damage increments per number of ricochets. */
-            player.TakeDamage(1 + _ricochets);
+            // player.TakeDamage(1 + _ricochets);
 
             return;
         }
@@ -60,8 +55,9 @@ public class RicochetProjectile : MonoBehaviour
             Vector2.Reflect(_currentVelocity, normal).normalized * projectileSpeed;
     }
 
-    public void Fire(Vector2 direction)
+    public void Fire(Vector2 direction, GunfightAgent attacker)
     {
+        _attacker = attacker;
         _rb.linearVelocity = _currentVelocity = direction.normalized * projectileSpeed;
     }
 }
