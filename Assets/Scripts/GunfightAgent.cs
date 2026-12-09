@@ -19,6 +19,7 @@ public class GunfightAgent : Agent
     [SerializeField] private GunfightAgent opponent;
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private Camera gameCamera;
+    [SerializeField] private Transform projectileContainer;
 
     private int _hitpoints;
     private float _gunCooldown;
@@ -34,10 +35,24 @@ public class GunfightAgent : Agent
         if (rb == null) rb = GetComponent<Rigidbody2D>();
         if (gameCamera == null) gameCamera = Camera.main;
         
+        DestroyAllProjectilesInArena();
+        
         _hitpoints = maximumHitpoints;
         _gunCooldown = 0f;
         transform.position = spawnPoint.position;
         rb.linearVelocity = Vector3.zero;
+    }
+
+    private void DestroyAllProjectilesInArena()
+    {
+        if (projectileContainer == null)
+        {
+            return;
+        }
+        for (var i = projectileContainer.childCount - 1; i >= 0; i--)
+        {
+            Destroy(projectileContainer.GetChild(i).gameObject);
+        }
     }
 
     public override void CollectObservations(VectorSensor sensor)
@@ -118,7 +133,7 @@ public class GunfightAgent : Agent
         if (gunWasFired && _gunCooldown <= 0f && projectilePrefab != null && muzzle != null)
         {
             _gunCooldown = shootCooldown;
-            GameObject bullet = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity);
+            GameObject bullet = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity, projectileContainer);
             Vector2 fireDirection = aimPivot != null ? aimPivot.right : Vector2.right;
 
             RicochetProjectile projectile = bullet.GetComponent<RicochetProjectile>();

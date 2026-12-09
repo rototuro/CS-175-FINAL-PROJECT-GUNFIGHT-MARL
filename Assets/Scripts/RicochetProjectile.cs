@@ -29,18 +29,19 @@ public class RicochetProjectile : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!collision.gameObject.CompareTag("Wall"))
-        {
-            return;
-        }
-
         if (collision.gameObject.TryGetComponent<GunfightAgent>(out var recipient))
         {
             recipient.RegisterHit(_attacker);
+            Destroy(gameObject);
             
             /* Damage increments per number of ricochets. */
             // player.TakeDamage(1 + _ricochets);
 
+            return;
+        }
+        
+        if (!collision.gameObject.CompareTag("Wall"))
+        {
             return;
         }
 
