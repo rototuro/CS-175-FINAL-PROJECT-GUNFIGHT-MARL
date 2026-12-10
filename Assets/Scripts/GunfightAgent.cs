@@ -8,6 +8,13 @@ public class GunfightAgent : Agent
     [Header("Reward Function")] 
     [SerializeField] private float stepPenalty = 0.0005f;
     
+    [Header("Spawn Randomization")]
+    [SerializeField] private Transform arenaCenter;
+    [SerializeField] private Vector2 arenaHalfExtents = new Vector2(4.0f, 3.0f);
+    [SerializeField] private float spawnJitterRadius = 1.5f;
+    [SerializeField] private float fighterClearanceRadius = 0.6f;
+    [SerializeField] private LayerMask spawnBlockMask;
+    
     [Header("Player Attributes")] 
     [SerializeField] private float movementSpeed = 6f;
     
@@ -52,7 +59,7 @@ public class GunfightAgent : Agent
         
         _hitpoints = maximumHitpoints;
         _gunCooldown = 0f;
-        transform.position = spawnPoint.position;
+        transform.position = GetSafeSpawnPosition();
         rb.linearVelocity = Vector3.zero;
     }
 
@@ -66,6 +73,33 @@ public class GunfightAgent : Agent
         {
             Destroy(projectileContainer.GetChild(i).gameObject);
         }
+    }
+    
+    private Vector3 GetSafeSpawnPosition()
+    {
+        Vector3 basePos = spawnPoint != null ? spawnPoint.position : transform.position;
+        Vector3 origin = arenaCenter != null ? arenaCenter.position : basePos;
+
+        for (int i = 0; i < 20; i++)
+        {
+            Vector2 offset = Random.insideUnitCircle * spawnJitterRadius;
+            float clampedX = Mathf.Clamp(basePos.x + offset.x, origin.x - arenaHalfExtents.x, origin.x + arenaHalfExtents.x);
+            float clampedY = Mathf.Clamp(basePos.y + offset.y, origin.y - arenaHalfExtents.y, origin.y + arenaHalfExtents.y);
+            Vector3 candidate = new Vector3(clampedX, clampedY, basePos.z);
+
+            Collider2D hit = Physics2D.OverlapCircle(candidate, fighterClearanceRadius, spawnBlockMask);
+            if (hit == null)
+            {
+                return candidate;
+            }
+        }
+
+        Vector3 fallback = new Vector3(
+            Mathf.Clamp(basePos.x, origin.x - arenaHalfExtents.x, origin.x + arenaHalfExtents.x),
+            Mathf.Clamp(basePos.y, origin.y - arenaHalfExtents.y, origin.y + arenaHalfExtents.y),
+            basePos.z
+        );
+        return fallback;
     }
 
     public override void CollectObservations(VectorSensor sensor)
@@ -185,18 +219,31 @@ public class GunfightAgent : Agent
         }
     }
 
-    public void RegisterHit(GunfightAgent assailant)
+    public void RegisterHit(GunfightAgent assailant, bool wasRicochet)
     {
         _hitpoints--;
         if (assailant != null && assailant != this)
         {
-            assailant.AddReward(1f);
+            if (wasRicochet)
+            {
+                assailant.AddReward(2f);
+            }
+            else
+            {
+                assailant.AddReward(1f);
+            }
         }
         AddReward(-1f);
 
         if (_hitpoints <= 0f)
         {
+            if (assailant != null && assailant != this)
+            {
+                assailant.AddReward(5f);
+            }
+            assailant.AddReward(-5f);
             EndEpisode();
+            
             if (opponent != null)
             {
                 opponent.EndEpisode();

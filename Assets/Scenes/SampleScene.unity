@@ -971,18 +971,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_RayLength
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_RaysPerDirection
-      value: 16
-      objectReference: {fileID: 0}
-    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_SphereCastRadius
-      value: 0.5
-      objectReference: {fileID: 0}
     - target: {fileID: 1886490071771390286, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_Name
       value: Arena
@@ -991,18 +979,6 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
-    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_RayLength
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_RaysPerDirection
-      value: 16
-      objectReference: {fileID: 0}
-    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_SphereCastRadius
-      value: 0.5
-      objectReference: {fileID: 0}
     - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: gameCamera
       value: 

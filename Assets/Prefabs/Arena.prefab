@@ -382,9 +382,16 @@ MonoBehaviour:
   hasUpgradedFromAgentParameters: 1
   MaxStep: 2500
   stepPenalty: 0.0005
+  arenaCenter: {fileID: 4564605217183646667}
+  arenaHalfExtents: {x: 4, y: 3}
+  spawnJitterRadius: 0.8
+  fighterClearanceRadius: 0.6
+  spawnBlockMask:
+    serializedVersion: 2
+    m_Bits: 192
   movementSpeed: 6
   weaponMode: 0
-  shootCooldown: 1
+  shootCooldown: 0.2
   maximumHitpoints: 5
   rb: {fileID: 7917724258615612440}
   aimPivot: {fileID: 1203478515468199775}
@@ -1192,6 +1199,13 @@ MonoBehaviour:
   hasUpgradedFromAgentParameters: 1
   MaxStep: 2500
   stepPenalty: 0.0005
+  arenaCenter: {fileID: 4564605217183646667}
+  arenaHalfExtents: {x: 4, y: 3}
+  spawnJitterRadius: 0.8
+  fighterClearanceRadius: 0.6
+  spawnBlockMask:
+    serializedVersion: 2
+    m_Bits: 192
   movementSpeed: 6
   weaponMode: 1
   shootCooldown: 2
@@ -1780,10 +1794,10 @@ MonoBehaviour:
   m_DetectableTags:
   - Player
   - Wall
-  m_RaysPerDirection: 9
+  m_RaysPerDirection: 16
   m_MaxRayDegrees: 105
   m_SphereCastRadius: 0.5
-  m_RayLength: 20
+  m_RayLength: 30
   m_RayLayerMask:
     serializedVersion: 2
     m_Bits: 4294967291
@@ -2293,10 +2307,10 @@ MonoBehaviour:
   m_DetectableTags:
   - Player
   - Wall
-  m_RaysPerDirection: 9
+  m_RaysPerDirection: 16
   m_MaxRayDegrees: 105
   m_SphereCastRadius: 0.5
-  m_RayLength: 20
+  m_RayLength: 30
   m_RayLayerMask:
     serializedVersion: 2
     m_Bits: 4294967291

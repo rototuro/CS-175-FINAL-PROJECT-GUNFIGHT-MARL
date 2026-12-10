@@ -31,7 +31,8 @@ public class RicochetProjectile : MonoBehaviour
     {
         if (collision.gameObject.TryGetComponent<GunfightAgent>(out var recipient))
         {
-            recipient.RegisterHit(_attacker);
+            bool wasRicochet = _ricochets >= 0;
+            recipient.RegisterHit(_attacker, wasRicochet);
             Destroy(gameObject);
             
             /* Damage increments per number of ricochets. */

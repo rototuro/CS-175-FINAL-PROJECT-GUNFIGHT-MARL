@@ -51,7 +51,7 @@ public class HitscanLaser : MonoBehaviour
             {
                 if (recipient != attacker)
                 {
-                    recipient.RegisterHit(attacker);
+                    recipient.RegisterHit(attacker, false);
                 }
                 break;
             }
