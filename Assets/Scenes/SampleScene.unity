@@ -360,6 +360,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -376,6 +384,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.56
@@ -449,6 +465,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -465,6 +489,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.56
@@ -538,6 +570,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -554,6 +594,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.2300005
@@ -627,6 +675,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -643,6 +699,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.67
@@ -716,6 +780,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -732,6 +804,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.21
@@ -805,6 +885,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -821,6 +909,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.21
@@ -894,6 +990,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_BehaviorName
       value: LaserSniper
@@ -910,6 +1014,14 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.2700005
@@ -979,10 +1091,26 @@ PrefabInstance:
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: movementSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: shootCooldown
+      value: 0.75
+      objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.67
