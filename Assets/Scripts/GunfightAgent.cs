@@ -5,8 +5,11 @@ using UnityEngine;
 
 public class GunfightAgent : Agent
 {
-    [Header("Player Attributes")] [SerializeField]
-    private float movementSpeed = 6f;
+    [Header("Reward Function")] 
+    [SerializeField] private float stepPenalty = 0.0005f;
+    
+    [Header("Player Attributes")] 
+    [SerializeField] private float movementSpeed = 6f;
     
     public enum WeaponMode
     {
@@ -28,6 +31,7 @@ public class GunfightAgent : Agent
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private Camera gameCamera;
     [SerializeField] private Transform projectileContainer;
+    [SerializeField] private ArenaObstacleRandomizer arenaObstacleRandomizer;
 
     private int _hitpoints;
     private float _gunCooldown;
@@ -44,6 +48,7 @@ public class GunfightAgent : Agent
         if (gameCamera == null) gameCamera = Camera.main;
         
         DestroyAllProjectilesInArena();
+        arenaObstacleRandomizer.RandomizeObstacles();
         
         _hitpoints = maximumHitpoints;
         _gunCooldown = 0f;
@@ -75,6 +80,10 @@ public class GunfightAgent : Agent
 
     public override void OnActionReceived(ActionBuffers actions)
     {
+        if (stepPenalty > 0f)
+        {
+            AddReward(-stepPenalty);
+        }
         _gunCooldown = Mathf.Max(0f, _gunCooldown - Time.fixedDeltaTime);
         ApplyActions(actions);
     }

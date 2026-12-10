@@ -971,29 +971,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_RayLength
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_RaysPerDirection
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 595243534755610961, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_SphereCastRadius
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1886490071771390286, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_Name
       value: Arena
       objectReference: {fileID: 0}
     - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: MaxStep
-      value: 2500
-      objectReference: {fileID: 0}
-    - target: {fileID: 2252932900987870040, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: gameCamera
       value: 
       objectReference: {fileID: 519420031}
-    - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_BehaviorName
-      value: LaserSniper
+    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_RayLength
+      value: 30
       objectReference: {fileID: 0}
-    - target: {fileID: 3730245122645076962, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_BehaviorType
-      value: 0
+    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_RaysPerDirection
+      value: 16
       objectReference: {fileID: 0}
-    - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: MaxStep
-      value: 2500
+    - target: {fileID: 2340979558859707848, guid: afba34e82b3bd7144964024e97760e09, type: 3}
+      propertyPath: m_SphereCastRadius
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 4261096452482437222, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: gameCamera
@@ -1037,14 +1045,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4564605217183646667, guid: afba34e82b3bd7144964024e97760e09, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8291553361997883885, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_BehaviorName
-      value: HeavyGunner
-      objectReference: {fileID: 0}
-    - target: {fileID: 8291553361997883885, guid: afba34e82b3bd7144964024e97760e09, type: 3}
-      propertyPath: m_BehaviorType
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
