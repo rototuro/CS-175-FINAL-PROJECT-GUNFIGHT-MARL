@@ -32,7 +32,7 @@ public class HitscanLaser : MonoBehaviour
         List<Vector3> points = new List<Vector3> { origin };
         Vector2 currentOrigin = origin;
         Vector2 currentDir = direction;
-        int bouncesRemaining = 1;
+        int bouncesRemaining = 2;
 
         while (true)
         {
@@ -57,7 +57,7 @@ public class HitscanLaser : MonoBehaviour
             }
 
             bool isWall = hit.collider.CompareTag("Wall") ||
-                          hit.collider.gameObject.layer == LayerMask.NameToLayer("ArenaWall");
+                          hit.collider.gameObject.layer == LayerMask.NameToLayer("Wall");
 
             if (isWall && bouncesRemaining > 0)
             {
