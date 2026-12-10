@@ -7,6 +7,13 @@ public class GunfightAgent : Agent
 {
     [Header("Player Attributes")] [SerializeField]
     private float movementSpeed = 6f;
+    
+    public enum WeaponMode
+    {
+        StandardProjectile,
+        HitscanLaser
+    }
+    [SerializeField] private WeaponMode weaponMode = WeaponMode.StandardProjectile;
 
     [SerializeField] private float shootCooldown = 0.5f;
     [SerializeField] private int maximumHitpoints = 3;
@@ -16,6 +23,7 @@ public class GunfightAgent : Agent
     [SerializeField] private Transform aimPivot;
     [SerializeField] private Transform muzzle;
     [SerializeField] private GameObject projectilePrefab;
+    [SerializeField] private HitscanLaser laserBeam;
     [SerializeField] private GunfightAgent opponent;
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private Camera gameCamera;
@@ -130,6 +138,7 @@ public class GunfightAgent : Agent
         }
 
         /* FIRE PROJECTILE */
+        /*
         if (gunWasFired && _gunCooldown <= 0f && projectilePrefab != null && muzzle != null)
         {
             _gunCooldown = shootCooldown;
@@ -140,6 +149,29 @@ public class GunfightAgent : Agent
             if (projectile != null)
             {
                 projectile.Fire(fireDirection, this);
+            }
+        }
+        */
+        if (gunWasFired && _gunCooldown <= 0f && muzzle != null)
+        {
+            _gunCooldown = shootCooldown;
+            Vector2 fireDirection = aimPivot != null ? aimPivot.right : Vector2.right;
+
+            if (weaponMode == WeaponMode.HitscanLaser)
+            {
+                if (laserBeam != null)
+                {
+                    laserBeam.FireLaser(muzzle.position, fireDirection, this);
+                }
+            }
+            else if (projectilePrefab != null)
+            {
+                GameObject bullet = Instantiate(projectilePrefab, muzzle.position, Quaternion.identity, projectileContainer);
+                RicochetProjectile projectile = bullet.GetComponent<RicochetProjectile>();
+                if (projectile != null)
+                {
+                    projectile.Fire(fireDirection, this);
+                }
             }
         }
     }
