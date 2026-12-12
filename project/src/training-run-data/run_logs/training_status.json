@@ -1,0 +1,267 @@
+{
+    "LaserSniper": {
+        "checkpoints": [
+            {
+                "steps": 1249938,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1249938.onnx",
+                "reward": -0.8431252378504723,
+                "creation_time": 1796873669.3327675,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1249938.pt"
+                ]
+            },
+            {
+                "steps": 1499994,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1499994.onnx",
+                "reward": -1.7687144471066338,
+                "creation_time": 1796874386.187706,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1499994.pt"
+                ]
+            },
+            {
+                "steps": 1749948,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1749948.onnx",
+                "reward": -1.4610573760100773,
+                "creation_time": 1796875050.2114494,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1749948.pt"
+                ]
+            },
+            {
+                "steps": 1952792,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1952792.onnx",
+                "reward": -2.021823862019707,
+                "creation_time": 1796875569.7843916,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1952792.pt"
+                ]
+            },
+            {
+                "steps": 1999960,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1999960.onnx",
+                "reward": -2.291250303387642,
+                "creation_time": 1796875794.18694,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-1999960.pt"
+                ]
+            },
+            {
+                "steps": 2000024,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2000024.onnx",
+                "reward": -2.291250303387642,
+                "creation_time": 1796875794.3007076,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2000024.pt"
+                ]
+            },
+            {
+                "steps": 2249966,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2249966.onnx",
+                "reward": -3.1235630605369806,
+                "creation_time": 1796879009.8606641,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2249966.pt"
+                ]
+            },
+            {
+                "steps": 2250030,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2250030.onnx",
+                "reward": -3.1235630605369806,
+                "creation_time": 1796879009.9574986,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2250030.pt"
+                ]
+            },
+            {
+                "steps": 2499947,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2499947.onnx",
+                "reward": -0.3516114470031526,
+                "creation_time": 1796879792.4691253,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2499947.pt"
+                ]
+            },
+            {
+                "steps": 2749995,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2749995.onnx",
+                "reward": null,
+                "creation_time": 1796880500.7392716,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2749995.pt"
+                ]
+            },
+            {
+                "steps": 2999990,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2999990.onnx",
+                "reward": 0.31724966168403623,
+                "creation_time": 1796881159.444204,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-2999990.pt"
+                ]
+            },
+            {
+                "steps": 3000054,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-3000054.onnx",
+                "reward": 0.31724966168403623,
+                "creation_time": 1796881159.5934951,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-3000054.pt"
+                ]
+            },
+            {
+                "steps": 3025997,
+                "file_path": "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-3025997.onnx",
+                "reward": -1.14640032351017,
+                "creation_time": 1796973206.7973168,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-3025997.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3025997,
+            "file_path": "results\\asymmetric_marl_v2\\LaserSniper.onnx",
+            "reward": -1.14640032351017,
+            "creation_time": 1796973206.7973168,
+            "auxillary_file_paths": [
+                "results\\asymmetric_marl_v2\\LaserSniper\\LaserSniper-3025997.pt"
+            ]
+        }
+    },
+    "HeavyGunner": {
+        "checkpoints": [
+            {
+                "steps": 1249938,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1249938.onnx",
+                "reward": 0.21943735890090466,
+                "creation_time": 1796873669.4013999,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1249938.pt"
+                ]
+            },
+            {
+                "steps": 1499994,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1499994.onnx",
+                "reward": 3.374142606343542,
+                "creation_time": 1796874386.2570262,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1499994.pt"
+                ]
+            },
+            {
+                "steps": 1749948,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1749948.onnx",
+                "reward": 2.3104139702660698,
+                "creation_time": 1796875050.27898,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1749948.pt"
+                ]
+            },
+            {
+                "steps": 1952792,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1952792.onnx",
+                "reward": 3.0958231275572494,
+                "creation_time": 1796875569.8450687,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1952792.pt"
+                ]
+            },
+            {
+                "steps": 1999960,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1999960.onnx",
+                "reward": 3.958749635145068,
+                "creation_time": 1796875794.2519355,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-1999960.pt"
+                ]
+            },
+            {
+                "steps": 2000024,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2000024.onnx",
+                "reward": 3.958749635145068,
+                "creation_time": 1796875794.3595223,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2000024.pt"
+                ]
+            },
+            {
+                "steps": 2249966,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2249966.onnx",
+                "reward": 4.75143695063889,
+                "creation_time": 1796879009.9222426,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2249966.pt"
+                ]
+            },
+            {
+                "steps": 2250030,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2250030.onnx",
+                "reward": 4.75143695063889,
+                "creation_time": 1796879010.0122397,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2250030.pt"
+                ]
+            },
+            {
+                "steps": 2499947,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2499947.onnx",
+                "reward": -0.6849445717202293,
+                "creation_time": 1796879792.5427134,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2499947.pt"
+                ]
+            },
+            {
+                "steps": 2749995,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2749995.onnx",
+                "reward": null,
+                "creation_time": 1796880500.8076928,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2749995.pt"
+                ]
+            },
+            {
+                "steps": 2999990,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2999990.onnx",
+                "reward": -0.08255015760660171,
+                "creation_time": 1796881159.5316522,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-2999990.pt"
+                ]
+            },
+            {
+                "steps": 3000054,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-3000054.onnx",
+                "reward": -0.08255015760660171,
+                "creation_time": 1796881159.6598563,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-3000054.pt"
+                ]
+            },
+            {
+                "steps": 3025997,
+                "file_path": "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-3025997.onnx",
+                "reward": 2.8536998480558395,
+                "creation_time": 1796973206.8911035,
+                "auxillary_file_paths": [
+                    "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-3025997.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3025997,
+            "file_path": "results\\asymmetric_marl_v2\\HeavyGunner.onnx",
+            "reward": 2.8536998480558395,
+            "creation_time": 1796973206.8911035,
+            "auxillary_file_paths": [
+                "results\\asymmetric_marl_v2\\HeavyGunner\\HeavyGunner-3025997.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.1.2+cpu"
+    }
+}
